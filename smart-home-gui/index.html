@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>智能家居控制中心</title>
+  </head>
+  <body>
+    <script>
+      if (location.protocol === 'file:' && !location.pathname.includes('/dist/')) {
+        location.replace(new URL('./dist/index.html', location.href).href)
+      }
+    </script>
+    <div id="app">
+      <main style="font-family: Arial, sans-serif; padding: 32px; line-height: 1.7;">
+        <h1>智能家居 GUI</h1>
+        <p>这是 Vue 3 + Vite 工程入口，不能直接用 file:// 打开源码入口。</p>
+        <p>请打开构建后的 dist/index.html，或通过 Vite 开发服务器访问。</p>
+      </main>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

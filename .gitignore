@@ -1,0 +1,28 @@
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Environment files
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Frontend dependencies and build output
+node_modules/
+.pnpm-store/
+dist/
+
+# Backend runtime data
+smart-home-backend/data/*.db
+smart-home-backend/data/*.db-*
+smart-home-backend/data/snapshots/
+
+# Logs and editor files
+*.log
+.idea/
+.vscode/
